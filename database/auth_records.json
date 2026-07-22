@@ -1,0 +1,7 @@
+[
+  {"uid":"EMP1001","email":"john@company.com","password_hash":"pbkdf2$sha256$310000$k9Pl71te8PtmHGVU-wUKiw==$EP07pAkYm9XEsareLRQjkruOxqb959wmSS38urgEGiU=","name":"John Doe","department":"Operations","role":"Employee","status":"Active"},
+  {"uid":"EMP1002","email":"mary@company.com","password_hash":"pbkdf2$sha256$310000$QjPedCY7343YyzVxn2XELQ==$iA0bb9o6Gph1y4Uo0KZgp7UTY3raNstQ7vqdUam5A3E=","name":"Mary Smith","department":"Finance","role":"Manager","status":"Active"},
+  {"uid":"EMP1003","email":"alex@company.com","password_hash":"pbkdf2$sha256$310000$u-sHO53VyOqSSfBkmMpSKQ==$SL5Pw3gw7Wte4t9hrInrG_og5AGp4IPFtE_l1u-1Qwo=","name":"Alex Chen","department":"Technology","role":"Administrator","status":"Active"},
+  {"uid":"EMP1004","email":"priya@company.com","password_hash":"pbkdf2$sha256$310000$1wkbqdA3hOt0A1PDZPY_5g==$YQhToTUI7Np_sa9EUIvJ40hDxi7n83N628CZhIP2zvw=","name":"Priya Patel","department":"Human Resources","role":"Employee","status":"Inactive"},
+  {"uid":"EMP1005","email":"sam@company.com","password_hash":"pbkdf2$sha256$310000$xpvu_uCstci2zHvkMqDKdA==$M_pH89c5WcVpxWPq5u_t5WZovoI8vn-QS-v90wV1-gU=","name":"Sam Wilson","department":"Security","role":"Employee","status":"Active"}
+]

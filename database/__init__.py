@@ -1,0 +1,2 @@
+"""Local authentication record storage."""
+
